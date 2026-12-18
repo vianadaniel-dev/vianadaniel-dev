@@ -23,9 +23,6 @@ status    : Open to exciting opportunities 🟢
 
 <p>Como desarrollador comprometido con el aprendizaje continuo, mi formación se ha consolidado en el ecosistema de RIWI en Colombia, especializándome de manera intensiva en desarrollo de software Full-Stack y preparación para la industria tecnológica.</p>
 
-<div align="center">
-  <img src="[https://github.com/user-attachments/assets/721a2736-3eba-40cc-8372-426655c3ad6d](https://github.com/user-attachments/assets/721a2736-3eba-40cc-8372-426655c3ad6d)" width="80%" alt="RIWI Training Pathway"/>
-</div>
 
 ---
 
