@@ -78,38 +78,6 @@ status    : Open to exciting opportunities 🟢
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <img src="[https://github-readme-stats.shion.dev/api?username=vianadaniel-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4f46e5&icon_color=4f46e5&text_color=c9d1d9](https://github-readme-stats.shion.dev/api?username=vianadaniel-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4f46e5&icon_color=4f46e5&text_color=c9d1d9)" width="100%" alt="GitHub Stats"/>
-      </td>
-      <td width="50%">
-        <img src="[https://github-readme-stats.shion.dev/api/top-langs/?username=vianadaniel-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4f46e5&text_color=c9d1d9](https://github-readme-stats.shion.dev/api/top-langs/?username=vianadaniel-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=4f46e5&text_color=c9d1d9)" width="100%" alt="Top Languages"/>
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="[https://streak-stats.demolab.com/?user=vianadaniel-dev&theme=tokyonight&hide_border=true&background=0d1117&stroke=4f46e5&ring=4f46e5&fire=ffffff&currStreakLabel=8888cc&sideLabels=8888cc&dates=c9d1d9&sideNums=c9d1d9&currStreakNum=ffffff](https://streak-stats.demolab.com/?user=vianadaniel-dev&theme=tokyonight&hide_border=true&background=0d1117&stroke=4f46e5&ring=4f46e5&fire=ffffff&currStreakLabel=8888cc&sideLabels=8888cc&dates=c9d1d9&sideNums=c9d1d9&currStreakNum=ffffff)" width="60%" alt="GitHub Streak"/>
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake-dark.svg)"/>
-    <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake.svg)"/>
-    <img alt="Contribution snake" src="[https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/vianadaniel-dev/vianadaniel-dev/output/github-contribution-grid-snake-dark.svg)" width="100%"/>
-  </picture>
-</div>
-
----
-
-<div align="center">
 
 ### 💼 Open to New Opportunities
 
